@@ -5,4 +5,4 @@
 * DS18B20 1 Vezetékes digitális hőérzékelő (Ellenállás: 4,7 kOhm)
 * Közepes próbapanel (400)
 
-![Raspberry megérkezett](https://ibb.co/MDf8Cr4)
+![Megérkezett a Raspberry](https://files.fm/u/jk2zm8k5)
