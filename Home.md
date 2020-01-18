@@ -1,3 +1,4 @@
-# Ez a Raspberry Smart-Home Projekt home felülete!
+# Ez a Raspberry Pi 4 Smart-Home Projekt home felülete!
 
-Itt a wiki-ben fogjuk leírni, a projekt minden egyes lépését.
+A mi projektünkben egy Smart-Home-ot hoztunk létre egy Raspberry Pi 4 segítségével. A hőérzékelő fogja a szoba hőmérsékletét egy MYSQL adatbázisban tárolni Python kód által folytonosan, amit majd mindig átad egy PHP weboldalnak, és ezt jeleníti meg dinamikusan(folyton frissülve a weboldal lefrissítése nélkül). A led szimulálja a termosztátot, ami akkor világít, tehát akkor van bekapcsolva, ha melegítenie kell a szobát arra a hőmérsékletre, amit a felhasználó megad a weboldalon keresztül. A mozgásérzékelő egy riasztót szimulál, amihez kell egy bluetooth-os hangszóró, és ezt a raspberryhez való hozzácsatlakoztatás után, a weboldalon egy gombkattintással lehet be illetve kikapcsolni a riasztót, bekapcsolás után az érzékelő mozgásra beriaszt, tehát egy általunk megadott mp3 fájlt játszik le a hangszórón. Majd mind ezt úgy is jelzi, hogy amint a mozgásérzékelés megtörtént, akkor egy e-mail értesítést küld a felhasználónak, hogy riasztás megtörtént, hiszen feltehetően egy betolakodó van a házban.
+
