@@ -4,12 +4,5 @@
 * Mozgásérzékelő (PIR)
 * DS18B20 1 Vezetékes digitális hőérzékelő (Ellenállás: 4,7 kOhm)
 * Közepes próbapanel (400)
-2. Feltelepítettük a Raspbian operációs rendszert.
-3. Feltelepítettünk ezután minden szükséges programot:
-* Python3
-* PHP
-* Apache2
-* MYSQL
-* PHPMYADMIN
-* ...
 
+![Raspberry megérkezett](https://ibb.co/MDf8Cr4)
