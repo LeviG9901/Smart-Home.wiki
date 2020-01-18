@@ -1,3 +1,2 @@
-# Fizikális összerelés
-1. Összeszereltük a Raspberry minden kompenensét.
-2. Csináltunk egy próba tesztet.
+# Beindítás
+Elindítottuk a Raspberry-t és feltelepítettük rá a Raspbian operációs rendszert.
