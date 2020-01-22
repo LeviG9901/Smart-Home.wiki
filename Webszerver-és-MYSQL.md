@@ -1,12 +1,12 @@
 # Webszerver (Apache, PHP) és a MYSQL telepítése
 
-<p>1. Webszervnek az Apache webserver-t telepítettük az alábi link segítségével:
+1. Webszervnek az Apache webserver-t telepítettük az alábi link segítségével:
 https://tinyurl.com/wofzesb
 2. Elsőként beírtuk a terminalba a következő parancsokat:
 * `sudo apt update`
 * `sudo apt install apache2 -y`
 3. Majd leteszteltük, hogy működik-e:
-* `http://localhost/`</p>
+* `http://localhost/`
 4. Utána feltelepítettük a PHP-t:
 * `sudo apt install php libapache2-mod-php -y`
 5. Kitöröltük az index.html file-t:
