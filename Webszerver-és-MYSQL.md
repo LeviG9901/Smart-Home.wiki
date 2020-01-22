@@ -23,3 +23,7 @@ https://tinyurl.com/ybxefgq9
 * `sudo apt install mariadb-server php-mysql`
 11. Kipróbáltuk, hogy működik-e rendesen:
 * `sudo mysql --user=root`
+12. Módosítottuk a root felhasználó jelszavát MYSQL-ben:
+* `DROP USER 'root'@'localhost';`
+* `CREATE USER 'root'@'localhost' IDENTIFIED BY 'password';`
+* `GRANT ALL PRIVILEGES ON *.* TO 'root'@'localhost' WITH GRANT OPTION;`
