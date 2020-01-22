@@ -1,7 +1,8 @@
 
-- Raspian telepítés 
+-Raspian telepítés 
 <p>
-- Letöltöttük a Noob  innen: 
+-Letöltöttük a Noob  innen: 
+<br></br>
 https://www.raspberrypi.org/downloads/noobs/
 </p>
 
