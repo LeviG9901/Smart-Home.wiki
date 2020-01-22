@@ -35,4 +35,7 @@ https://tinyurl.com/wofzesb
 * `sudo /etc/init.d/apache2 restart`
 16. Leteszteltük, hogy működik-e a PHPMYADMIN:
 * `http://127.0.0.1/phpmyadmin`
-17. Majd létrehoztunk a PHPMYADMIN-on belül két saját táblát.
+17. Majd létrehoztunk egy adatbázist.
+18. Az adatbázison belül létrehoztunk két táblát ezen a néven:
+* test2
+* move
