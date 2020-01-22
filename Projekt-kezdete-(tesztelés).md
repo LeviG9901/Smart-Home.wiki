@@ -3,7 +3,6 @@
 <p>
 -Letöltöttük a Noob  innen: 
 <br></br>
-https://www.raspberrypi.org/downloads/noobs/
 </p>
 
 <p>
