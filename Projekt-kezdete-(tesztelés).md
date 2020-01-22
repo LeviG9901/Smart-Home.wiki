@@ -2,7 +2,7 @@
 -Raspian telepítés 
 
 -Letöltöttük a Noob  innen:
-<br>https://tinyurl.com/qy9nght</br>
+<br>https://www.raspberrypi.org/downloads/noobs/</br>
 
 
 <p>
