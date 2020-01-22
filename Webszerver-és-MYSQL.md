@@ -18,7 +18,7 @@ https://tinyurl.com/wofzesb
 8. Ezután elindítottuk a böngészőt és rámentünk megint:
 * `http://localhost/`
 9. Majd következett a MYSQL telepítése az alábbi link segítségével:
-https://tinyurl.com/ybxefgq9
+<br>https://tinyurl.com/ybxefgq9</br>
 10. Feltelepítettük a MYSQL mariadb server-t:
 * `sudo apt install mariadb-server php-mysql`
 11. Kipróbáltuk, hogy működik-e rendesen:
