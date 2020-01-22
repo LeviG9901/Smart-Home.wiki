@@ -1,9 +1,9 @@
 
 -Raspian telepítés 
-<p>
--Letöltöttük a Noob  innen: 
+
+-Letöltöttük a Noob  innen:
 <br>https://tinyurl.com/qy9nght</br>
-</p>
+
 
 <p>
 -Sd kártyaolvasó használatával egy laptopról 
