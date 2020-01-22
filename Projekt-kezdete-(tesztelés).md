@@ -2,15 +2,15 @@
 
 # Raspian telepítés 
 <p>
-*Letöltöttük a Noob  innen: 
+-Letöltöttük a Noob  innen: 
 [NOOBS letöltés](https://www.raspberrypi.org/downloads/noobs/)
 </p>
 <p>
-*Sd kártyaolvasó használatával egy laptopról 
+-Sd kártyaolvasó használatával egy laptopról 
 rámásoltam  a Noobs-ot a sd kártyára 
 </p>
 
-*Bedugtam az sd kártyát a raspberrybe és internet beállítások után feltelepítettem a Raspbian operációs rendszert.
+-Bedugtam az sd kártyát a raspberrybe és internet beállítások után feltelepítettem a Raspbian operációs rendszert.
 
 ![72334049_2449357231785948_870274066248892416_n](https://user-images.githubusercontent.com/49748101/72670815-801f2a00-3a42-11ea-9303-a449cb1e7ae3.jpg)
 
