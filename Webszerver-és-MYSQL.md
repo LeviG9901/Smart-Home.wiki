@@ -27,3 +27,12 @@ https://tinyurl.com/ybxefgq9
 * `DROP USER 'root'@'localhost';`
 * `CREATE USER 'root'@'localhost' IDENTIFIED BY 'password';`
 * `GRANT ALL PRIVILEGES ON *.* TO 'root'@'localhost' WITH GRANT OPTION;`
+13. Feltelepítettük a PHPMYADMIN-t is:
+* `sudo apt install phpmyadmin`
+14. Engedélyeztük a mysqli bővítményt is:
+* `sudo phpenmod mysqli`
+15. Újraindítottuk az apache server-t:
+* `sudo /etc/init.d/apache2 restart`
+16. Leteszteltük, hogy működik-e a PHPMYADMIN:
+* `http://127.0.0.1/phpmyadmin`
+17. Majd létrehoztunk a PHPMYADMIN-on belül két saját táblát.
