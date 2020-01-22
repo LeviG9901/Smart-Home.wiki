@@ -14,7 +14,7 @@ https://tinyurl.com/wofzesb
 6. Elkészítettük a php file-t:
 * sudo leafpad index.php
 7. Leteszteltük, hogy beleírtunk:
-* /*<?php echo "hello world"; ?>*/
+* (francia zárójel)?php echo "hello world"; ?(francia zárójel)
 8. Ezután elindítottuk a böngészőt és rámentünk megint:
 * http://localhost/
 9. Majd következett a MYSQL telepítése az alábbi link segítségével:
