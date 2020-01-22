@@ -18,4 +18,4 @@ https://tinyurl.com/wofzesb
 8. Ezután elindítottuk a böngészőt és rámentünk megint:
 * `http://localhost/`
 9. Majd következett a MYSQL telepítése az alábbi link segítségével:
-* https://tinyurl.com/ybxefgq9
+https://tinyurl.com/ybxefgq9
